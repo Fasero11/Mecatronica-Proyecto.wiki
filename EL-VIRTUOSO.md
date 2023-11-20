@@ -1,2 +1,19 @@
-From all ideas we gathered in the brainstorming we finally decided to make an autonomous flute. So, you are welcome to "EL VIRTUOSO" wiki. 
+Welcome to "EL VIRTUOSO" wiki!
 
+# INTRODUCTION 
+
+# MATERIALS
+
+# 3D DESIGN
+
+# HOLES' COVERING
+
+# PERFORMANCE
+
+# FUTURE PERSPECTIVES
+
+# TOTAL BUDGET
+
+# CONCLUSION 
+
+# VIDEO
