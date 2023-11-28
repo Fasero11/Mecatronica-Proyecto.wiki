@@ -37,10 +37,9 @@ These were our initial structures and ideas of modelling:
 
 Final results: 
 
-
-
-
-
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/ball_short_long.giff" width="30%" height="30%">
+</p>
 
 # HOLES' COVERING
 As you can see, the balls that place in all holes are made of hard plastic and the did not fit well in all holes. So, we needed to find a solution for it and humanize the balls. 
