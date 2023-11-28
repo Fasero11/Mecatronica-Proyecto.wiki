@@ -24,10 +24,14 @@ As this project is made up by students, we have limited resources of materials s
 # 3D DESIGN
 From high school, it is quite common to have one flute at home but to start modelling our prototypes, we needed a 3D flute imported to have a truthful guide:
 
-We doubted about making the structure modular or no, but we finally decided to use a modular structure. It does not take long time to print and if we made any mistakes it is far easier to fix them.
 
+
+
+We doubted about making the structure modular or no, but we finally decided to use a modular structure. It did not take long time to print and if we made any mistakes it was far easier to fix them.
 
 These were our initial structures and ideas of modelling: 
+
+
 
 
 Final results: 
@@ -35,7 +39,24 @@ Final results:
 
 
 
+
+
 # HOLES' COVERING
+As you can see, the balls that place in all holes are made of hard plastic and the did not fit well in all holes. So, we needed to find a solution for it and humanize the balls. 
+
+We looked for many solutions such as: styrofoam balls, modeling clay, rubber balls... but, they did not success. Using modeled foam rubber was the best option.
+
+To make the holes' cover it is necessary to follow the next steps: 
+
+* **Step 1:**
+
+* **Step 2:**
+
+* **Step 3:**
+
+* **Step 4:**
+
+* **Step 5:**
 
 # MECHANICS
 
