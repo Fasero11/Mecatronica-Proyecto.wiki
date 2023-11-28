@@ -38,7 +38,11 @@ These were our initial structures and ideas of modelling:
 Final results: 
 
 <p align="center">
-   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/ball_short_long.giff" width="30%" height="30%">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/ball_short_long.gif" width="30%" height="30%">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/base_velcro.gif" width="30%" height="30%">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/in_out.gif" width="30%" height="30%">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/long_short.gif" width="30%" height="30%">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/tower_diagonal.gif" width="30%" height="30%">
 </p>
 
 # HOLES' COVERING
