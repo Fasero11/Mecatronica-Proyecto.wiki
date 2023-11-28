@@ -27,7 +27,7 @@ From high school, it is quite common to have one flute at home but to start mode
 
 
 
-We doubted about making the structure modular or no, but we finally decided to use a modular structure. It did not take long time to print and if we made any mistakes it was far easier to fix them.
+We doubted about making the structure modular or no, but we finally decided to use a **modular** structure. It did not take long time to print and if we made any mistakes it was far easier to fix them.
 
 These were our initial structures and ideas of modelling: 
 
@@ -44,19 +44,49 @@ Final results:
 # HOLES' COVERING
 As you can see, the balls that place in all holes are made of hard plastic and the did not fit well in all holes. So, we needed to find a solution for it and humanize the balls. 
 
-We looked for many solutions such as: styrofoam balls, modeling clay, rubber balls... but, they did not success. Using modeled foam rubber was the best option.
+We looked for many solutions such as: styrofoam balls, modeling clay, rubber balls... but, they did not success. Using **modeled foam rubber** was the best option.
 
 To make the holes' cover it is necessary to follow the next steps: 
 
-* **Step 1:**
+### **Step 1**
+Gather all materials: 
+* A towel to protect the working surface
+* Foam sheets
+* Scissors
+* Iron
+* A4 paper folded in half
+* The 3D printed pieces we want to cover
 
-* **Step 2:**
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step1.jpeg" width="30%" height="30%">
+</p>
 
-* **Step 3:**
+### **Step 2**
+Cut the foam sheets into pieces that fit the piece to be covered. It is advisable to leave a few extra centimeters just in case.
 
-* **Step 4:**
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step2.jpeg" width="30%" height="30%">
+</p>
 
-* **Step 5:**
+### **Step 3**
+Take one of the previously cut foam pieces and insert it between the previously folded paper.
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step3.jpeg" width="30%" height="30%">
+</p>
+
+
+### **Step 4**
+With the iron heated, make several passes over the paper until you see the foam sheets shrink.
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step4.jpeg" width="30%" height="30%">
+</p>
+
+### **Step 5**
+Quickly, before the material cools, stretch it over the surface you want to cover and apply force until it becomes taut. Secure it with a rubber band to prevent movement.
+
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step5.jpeg" width="30%" height="30%">
+</p>
 
 # MECHANICS
 
