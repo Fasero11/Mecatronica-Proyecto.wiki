@@ -24,17 +24,28 @@ As this project is made up by students, we have limited resources of materials s
 
 # 3D DESIGN
 From high school, it is quite common to have one flute at home but to start modelling our prototypes, we needed a 3D flute imported to have a truthful guide:
-
-
-
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/flute_3d.jpeg" width="50%" height="50%">
+</p>
 
 We doubted about making the structure modular or no, but we finally decided to use a **modular** structure. It did not take long time to print and if we made any mistakes it was far easier to fix them.
 
 These were our initial structures and ideas of modelling: 
 
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/initial_3d_structure.jpeg" width="150" height="300">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/initial_3d_structure_2.jpeg" width="200" height="300">
+      <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/initial_3d_structure_3.jpeg" width="30%" height="30%">
+</p>
 
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/printed_initial_bottom_part.jpeg" width="30%" height="30%">   
+</p>
 
-
+<p align="center">  
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/stand.jpeg" width="30%" height="30%"> 
+ <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/stand_2.jpeg" width="30%" height="30%"> 
+</p>
 Final results: 
 
 <p align="center">
@@ -43,6 +54,14 @@ Final results:
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/in_out.gif" width="30%" height="30%">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/long_short.gif" width="30%" height="30%">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/tower_diagonal.gif" width="30%" height="30%">
+</p>
+
+This is how it looks when everything is mounted: 
+
+<p align="center">  
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_front.jpeg" width="30%" height="30%"> 
+ <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_back.jpeg" width="30%" height="30%"> 
+ <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_lay_down.jpeg" width="30%" height="30%">  
 </p>
 
 # HOLES' COVERING
@@ -92,7 +111,22 @@ Quickly, before the material cools, stretch it over the surface you want to cove
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step5.jpeg" width="30%" height="30%">
 </p>
 
+This is the final look: 
+
+<p align="center">  
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_foam.jpeg" width="70%" height="70%"> 
+</p>
+
 # MECHANICS
+
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/initial_mechanics.gif" width="40%" height="40%">
+</p>
+
+<p align="center">
+   <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/mechanic.gif" width="40%" height="40%">
+</p>
+
 
 # SOFTWARE 
 
