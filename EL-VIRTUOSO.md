@@ -14,22 +14,21 @@ As this project is made up by students, we have limited resources of materials s
 | --- | --- | --- |
 | [ESP 32](https://www.amazon.es/AZDelivery-NodeMCU-ESP-WROOM-32-Tablero-Desarrollo/dp/B071P98VTG/ref=asc_df_B071P98VTG/?tag=&linkCode=df0&hvadid=420332609952&hvpos=&hvnetw=g&hvrand=5620815797333341250&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-367709801435&mcid=3d70e6bcfd893892ad3765abff89e9f9&ref=&adgrpid=98816269809&th=1) | This ESP32 development board enables dynamic prototyping with straightforward programming | 10,99€ |
 | [Breadboard](https://www.amazon.es/AZDelivery-NodeMCU-ESP-WROOM-32-Tablero-Desarrollo/dp/B071P98VTG/ref=asc_df_B071P98VTG/?tag=&linkCode=df0&hvadid=420332609952&hvpos=&hvnetw=g&hvrand=5620815797333341250&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-367709801435&mcid=3d70e6bcfd893892ad3765abff89e9f9&ref=&adgrpid=98816269809&th=1) | Prototype board for the quick establishment of electronic circuits with 400 contacts | 5,49€ |
-| [Jump Wires](https://www.amazon.es/Ociodual-protoboard-arduino-solderless-breadboard/dp/B075NFPLN9/ref=asc_df_B075NFPLN9/?tag=googshopes-21&linkCode=df0&hvadid=529772282285&hvpos=&hvnetw=g&hvrand=4409983058996485794&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-1463286893645&psc=1&mcid=bc1ee9257021399991eeccb3752678c8) |  wires that have connector pins at each end | 3,79€ |
+| [Jump Wires](https://www.amazon.es/Ociodual-protoboard-arduino-solderless-breadboard/dp/B075NFPLN9/ref=asc_df_B075NFPLN9/?tag=googshopes-21&linkCode=df0&hvadid=529772282285&hvpos=&hvnetw=g&hvrand=4409983058996485794&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-1463286893645&psc=1&mcid=bc1ee9257021399991eeccb3752678c8) |  Wires that have connector pins at each end | 3,79€ |
 | [Flute](https://www.amazon.es/Hohner-18829-Flauta-de-pl%C3%A1stico/dp/B005ZPEZ9W/ref=asc_df_B005ZPEZ9W/?tag=googshopes-21&linkCode=df0&hvadid=195290224540&hvpos=&hvnetw=g&hvrand=10066154410005650953&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-83156655420&psc=1&mcid=715c1d65af0436b891138e6ef65efd83) | Hohner flute | 11,79€ |
-| [PLA](https://www.amazon.es/SUNLU-Filamento-Impresoras-Impresiones-Tolerancia/dp/B0CB8FYSTK/ref=asc_df_B0CB8FYSTK/?tag=googshopes-21&linkCode=df0&hvadid=678641603682&hvpos=&hvnetw=g&hvrand=17017229429629203987&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2217389660128&psc=1&mcid=72fec89866873ee8820b85193700c760) | filament for 3D printer | 17,99€ |
-| [Bluetooth Module]() | row 2 column 2 | row 2 column 3 |
-| [Foam rubber]() | row 2 column 2 | row 2 column 3 |
-| [Elastic Bands]() | row 2 column 2 | row 2 column 3 |
+| [PLA](https://www.amazon.es/SUNLU-Filamento-Impresoras-Impresiones-Tolerancia/dp/B0CB8FYSTK/ref=asc_df_B0CB8FYSTK/?tag=googshopes-21&linkCode=df0&hvadid=678641603682&hvpos=&hvnetw=g&hvrand=17017229429629203987&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2217389660128&psc=1&mcid=72fec89866873ee8820b85193700c760) | Filament for 3D printer | 17,99€ |
+| [Foam rubber](https://www.amazon.es/INNSPIRO-l%C3%A1minas-b%C3%A1sicos-20x30cm-x1mm-Surtido/dp/B0BXPL9BM9/ref=asc_df_B0BXPL9BM9/?tag=googshopes-21&linkCode=df0&hvadid=669612471833&hvpos=&hvnetw=g&hvrand=1935013056453783586&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2194586748867&psc=1&mcid=fdadb1f61ee33da49bc4f6a54bf87844) | Foam rubber used in crafts | 1,66€ |
+| [Elastic Bands](https://es.aliexpress.com/i/1005002634545662.html?gatewayAdapt=glo2esp) | Small elastic rubber bands | 0,62€ |
 
 # 3D DESIGN
 
 # HOLES' COVERING
 
-# PERFORMANCE
+# MECHANICS
+
+# SOFTWARE 
 
 # FUTURE PERSPECTIVES
-
-# TOTAL BUDGET
 
 # CONCLUSION 
 
