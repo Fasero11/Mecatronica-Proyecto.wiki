@@ -19,8 +19,21 @@ As this project is made up by students, we have limited resources of materials s
 | [PLA](https://www.amazon.es/SUNLU-Filamento-Impresoras-Impresiones-Tolerancia/dp/B0CB8FYSTK/ref=asc_df_B0CB8FYSTK/?tag=googshopes-21&linkCode=df0&hvadid=678641603682&hvpos=&hvnetw=g&hvrand=17017229429629203987&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2217389660128&psc=1&mcid=72fec89866873ee8820b85193700c760) | Filament for 3D printer | 17,99€ |
 | [Foam rubber](https://www.amazon.es/INNSPIRO-l%C3%A1minas-b%C3%A1sicos-20x30cm-x1mm-Surtido/dp/B0BXPL9BM9/ref=asc_df_B0BXPL9BM9/?tag=googshopes-21&linkCode=df0&hvadid=669612471833&hvpos=&hvnetw=g&hvrand=1935013056453783586&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2194586748867&psc=1&mcid=fdadb1f61ee33da49bc4f6a54bf87844) | Foam rubber used in crafts | 1,66€ |
 | [Elastic Bands](https://es.aliexpress.com/i/1005002634545662.html?gatewayAdapt=glo2esp) | Small elastic rubber bands | 0,62€ |
+| TOTAL |  | 52,33€ |
 
 # 3D DESIGN
+From high school, it is quite common to have one flute at home but to start modelling our prototypes, we needed a 3D flute imported to have a truthful guide:
+
+We doubted about making the structure modular or no, but we finally decided to use a modular structure. It does not take long time to print and if we made any mistakes it is far easier to fix them.
+
+
+These were our initial structures and ideas of modelling: 
+
+
+Final results: 
+
+
+
 
 # HOLES' COVERING
 
