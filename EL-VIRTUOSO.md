@@ -2,12 +2,12 @@ Welcome to "EL VIRTUOSO" wiki!
 
 # INTRODUCTION 
 
-From the [brainstorming](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/Brainstorming) section, we finally decided to implement our lovely autonomous flute aka Virtuoso. The origin of this name is due to we want to worship the relevance of a high-skilled musician but in this case the own instrument. Besides, the name of this adjective is almost the same in Spanish and English, so it is a way to stay true to what we want to convey.
+From the [brainstorming](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/Brainstorming) section, we finally decided to implement our lovely autonomous recorder, also known as El Virtuoso. The idea of this name comes from the Italian word "virtuoso", which refers to an individual who possesses an outstanding talent and technical ability in a particular art, in this case, playing a musical instrument. In addition, since this word comes from Italian, it is pronounced the same both in Spanish and English, so it is a way to stay true to what we want to convey.
 
 # MATERIALS
-An important step to bear in mind is how we will handle the construction of Virtuoso: how will we assemble and manage the materials for this project? 
+An important step to bear in mind is how we will handle the construction of Virtuoso. How will we manage and assemble the materials for this project?
 
-As this project is made up by students, we have limited resources of materials so, we decided to use the following ones and its following prices: 
+As this project is made by students, we have limited resources and means of production. The following list includes the materials used and its approximate prices: 
 
 
 | Material | Description | Price |
@@ -23,14 +23,14 @@ As this project is made up by students, we have limited resources of materials s
 | TOTAL |  | 52,98€ |
 
 # 3D DESIGN
-From high school, it is quite common to have one flute at home but to start modelling our prototypes, we needed a 3D flute imported to have a truthful guide:
+From high school, it is quite common to have one recorder at home, but to start modeling our prototypes, we needed a 3D flute imported to have a truthful guide:
 <p align="center">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/flute_3d.jpeg" width="50%" height="50%">
 </p>
 
-We doubted about making the structure modular or no, but we finally decided to use a **modular** structure. It did not take long time to print and if we made any mistakes it was far easier to fix them.
+We doubted whether to make the structure modular or not, but we finally decided to use a **modular** structure fixed together with M3 screws. It did not take a long time to print and if we made any mistakes it was far easier to fix them.
 
-These were our initial structures and ideas of modelling: 
+These were our initial structures and ideas for modeling: 
 
 <p align="center">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/initial_3d_structure.jpeg" width="150" height="300">
@@ -56,7 +56,7 @@ Final results:
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/tower_diagonal.gif" width="30%" height="30%">
 </p>
 
-This is how it looks when everything is mounted: 
+This is how it looks when everything is assembled: 
 
 <p align="center">  
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_front.jpeg" width="30%" height="30%"> 
@@ -64,10 +64,10 @@ This is how it looks when everything is mounted:
  <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/mounted_lay_down.jpeg" width="30%" height="30%">  
 </p>
 
-# HOLES' COVERING
-As you can see, the balls that place in all holes are made of hard plastic and the did not fit well in all holes. So, we needed to find a solution for it and humanize the balls. 
+# COVERING THE HOLES.
+As you can see, the balls that were placed in every hole were made of hard plastic and did not fit well in the holes. So, we needed to find a solution for it and "humanize" the balls. In other words, we needed to make the end-effectors more similar to a human finger. 
 
-We looked for many solutions such as: styrofoam balls, modeling clay, rubber balls... but, they did not success. Using **modeled foam rubber** was the best option.
+We looked for many solutions such as styrofoam balls, modeling clay, rubber balls... but none of them were successful. In the end, using **modeled foam rubber** was the best option, since its texture was the closest one to the human skin.
 
 To make the holes' cover it is necessary to follow the next steps: 
 
@@ -78,7 +78,7 @@ Gather all materials:
 * Scissors
 * Iron
 * A4 paper folded in half
-* The 3D printed pieces we want to cover
+* The 3D-printed pieces we want to cover
 
 <p align="center">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/images/cover_ball_images/step1.jpeg" width="30%" height="30%">
