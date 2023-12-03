@@ -131,9 +131,9 @@ This is the final look:
 
 # SOFTWARE 
 
-## Midi format
+## MIDI format
 
-A file that has the .MID or .MIDI file extension is the Musical Instrument Digital Interface (MID) file. It is different from ordinary audio files like WAV or MP3 in that it does not carry the actual audio content; therefore, it is quite smaller in size. The content includes the notes played, their time, duration and desired volume for each note.
+A file that has the .MID or .MIDI file extension is a Musical Instrument Digital Interface (MID) file. It is different from ordinary audio files like WAV or MP3 in that it does not carry the actual audio content; therefore, it is quite smaller in size. The content includes the notes played, their time, duration, and the desired volume for each note.
 
 The MID file essentially consists of information that explains how the sound should be heard when paired with the playback device or loaded into specific software that interprets audio data. This makes it an ideal tool for sharing music data between compatible applications and over a low-bandwidth connection. The smaller size allows for easy storage for which even floppy disks can be used.
 
