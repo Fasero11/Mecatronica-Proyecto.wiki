@@ -20,7 +20,8 @@ As this project is made by students, we have limited resources and means of prod
 | [Foam rubber](https://www.amazon.es/INNSPIRO-l%C3%A1minas-b%C3%A1sicos-20x30cm-x1mm-Surtido/dp/B0BXPL9BM9/ref=asc_df_B0BXPL9BM9/?tag=googshopes-21&linkCode=df0&hvadid=669612471833&hvpos=&hvnetw=g&hvrand=1935013056453783586&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=20296&hvtargid=pla-2194586748867&psc=1&mcid=fdadb1f61ee33da49bc4f6a54bf87844) | Foam rubber used in crafts | 1,66€ |
 | [Elastic Bands](https://es.aliexpress.com/i/1005002634545662.html?gatewayAdapt=glo2esp) | Small elastic rubber bands | 0,62€ |
 | [Velcro](https://es.aliexpress.com/item/1005003012023047.html?src=google&src=google&albch=shopping&acnt=439-079-4345&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=18928172568&albag=&trgt=&crea=es1005003012023047&netw=x&device=c&albpg=&albpd=es1005003012023047&gad_source=4&gclid=CjwKCAiAvJarBhA1EiwAGgZl0CSlKaXxf6qapdwsZjJs6d4yW7-AgZJgfeVpGoyS1rXr-yUr6nwOhRoCDf8QAvD_BwE&gclsrc=aw.ds&aff_fcid=36032a8b2b6b45b6aaab4586d467e3e2-1701201122404-06324-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=36032a8b2b6b45b6aaab4586d467e3e2-1701201122404-06324-UneMJZVf&terminal_id=bf4fbc400cfc4598831d1c47a1374d85&afSmartRedirect=y) | to stick some parts of the flute and 3D printer | 0,65€ |
-| TOTAL |  | 52,98€ |
+| [sg90](https://www.amazon.es/Miuzei-Caminar-Helic%C3%B3ptero-Veh%C3%ADculo-Control/dp/B0BBR4D8SZ/ref=sr_1_1_sspa?keywords=Sg90%2BServo&qid=1701599573&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1) | Servos that move the sticks | 3,30€ x 8 |
+| TOTAL |  | 79,38€ |
 
 # 3D DESIGN
 From high school, it is quite common to have one recorder at home, but to start modeling our prototypes, we needed a 3D flute imported to have a truthful guide:
