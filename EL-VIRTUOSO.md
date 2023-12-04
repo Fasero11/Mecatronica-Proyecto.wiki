@@ -120,6 +120,8 @@ This is the final look:
 
 # MECHANICS
 
+To connect the end-effectors to the servos, we designed and printed two different servo crowns. These crowns are based on [this](https://www.thingiverse.com/thing:5164149) 3D design by Tokyo_Bird. By adapting their model to our needs, we were able to make a perfect fit. In addition, a small hole was left in the crown so we could connect the piece to the servo using a small M2 screw. The final result were some truly robust servo crowns that allowed us to connect the servos with the end-effectors easily.
+
 <p align="center">
    <img src="https://github.com/Fasero11/Mecatronica-Proyecto/blob/main/gifs/initial_mechanics.gif" width="40%" height="40%">
 </p>
