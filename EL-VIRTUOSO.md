@@ -2,10 +2,10 @@ Welcome to "EL VIRTUOSO" wiki!
 
 # INTRODUCTION 
 
-From the [brainstorming](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/Brainstorming) section, we finally decided to implement our lovely autonomous recorder, also known as El Virtuoso. The idea of this name comes from the Italian word "virtuoso", which refers to an individual who possesses an outstanding talent and technical ability in a particular art, in this case, playing a musical instrument. In addition, since this word comes from Italian, it is pronounced the same both in Spanish and English, so it is a way to stay true to what we want to convey.
+From the [brainstorming](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/Brainstorming) section, we finally decided to implement our lovely autonomous recorder, also known as El Virtuoso. This name comes from the Italian word "virtuoso", which refers to an individual who possesses an outstanding talent and technical ability in a particular art, in this case, playing a musical instrument. In addition, since this word comes from Italian, it is pronounced the same both in Spanish and English, so it is a way to stay true to what we want to convey.
 
 # MATERIALS
-An important step to bear in mind is how we will handle the construction of Virtuoso. How will we manage and assemble the materials for this project?
+An important step to remember is how we will handle the construction of Virtuoso. How will we manage and assemble the materials for this project?
 
 As this project is made by students, we have limited resources and means of production. The following list includes the materials used and its approximate prices: 
 
@@ -130,6 +130,11 @@ This is the final look:
 
 
 # SOFTWARE 
+There are two different Arduino Sketches: flauta_esp.ino and flauta_mega.ino.
+
+flauta_esp.ino uses the library "ESP32Servo.h" an is intended for the ESP32. In addition, it implements Bluetooth capabilities so you can command the robot with your phone using any Bluetooth Terminal app. For example [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&hl=es_EC&pli=1). When using this board make sure you use servos that work at 3.3v. You can also use 5v servos, but you will need to use a step-down module or a voltage divider to reduce the voltage.
+
+flauta_mega.ino uses "Servo.h" and works in any Arduino board. However, the board will need at least 8 PWM pins to control all the servos. By adding a Bluetooth module to the board you could control the robot with your phone using the flauta_esp.ino code.
 
 ## MIDI format
 
@@ -138,7 +143,18 @@ A file that has the .MID or .MIDI file extension is a Musical Instrument Digital
 The MID file essentially consists of information that explains how the sound should be heard when paired with the playback device or loaded into specific software that interprets audio data. This makes it an ideal tool for sharing music data between compatible applications and over a low-bandwidth connection. The smaller size allows for easy storage for which even floppy disks can be used.
 
 # FUTURE PERSPECTIVES
+One of the best things about this project is its expandability. The robot could be easily improved by using better materials, servos, and of course, a better recorder. Based on the Bluetooth code we have implemented we could create a custom Android / iOS app that would allow the user to upload their favorite songs to the robot and play them right away. Moreover, some LEDs and a screen could be added to serve as a reference for the user. The LEDs would be synchronized with the tempo of the song, so the user had a visual metronome as a support. The screen would show the list of notes to play, so the user can anticipate the following notes. In addition, the robot could be easily made portable by adding an external battery.
 
 # CONCLUSION 
+This project turned out to be more ambitious than we had anticipated. Although the results are far from perfect, we have learned a lot about design and engineering. Also, we had a ton of fun making our ideas come to life. We were able to overcome the problems we encountered during development and improve from our mistakes. 
+
+We think this is a truly fun and original project. The idea of making a robot do something so human and creative as playing an instrument has captivated us since the first moment we thought of it. We invite everyone to continue this project and improve it as you consider. Feel free to use all the available resources, do some engineering for yourself, and have fun! 
+
 
 # VIDEO
+
+https://github.com/Fasero11/Mecatronica-Proyecto/assets/86266311/0cd520cb-365a-4fa7-b393-0a77626eb955
+
+https://github.com/Fasero11/Mecatronica-Proyecto/assets/86266311/16bf21fb-6f18-45e9-be2a-c1d1e34919c6
+
+https://github.com/Fasero11/Mecatronica-Proyecto/assets/86266311/5a712b0f-74df-49e9-96fd-25402492cf61
